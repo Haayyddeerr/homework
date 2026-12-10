@@ -1,0 +1,8 @@
+name=input("Name =  ")
+prof=input("Profession =  ")
+city=input("City =  ")
+print("==== Business card ====")
+print("Name =  ",name)
+print("Proffesion =  ",prof)
+print("City =  ",city)
+print("=======================")

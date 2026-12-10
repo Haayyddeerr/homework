@@ -1,0 +1,6 @@
+amount=float(input("Amount = "))
+rate=float(input("Rate = "))
+comission=float(input("Commission = %"))
+received=amount*rate*(1-comission/100)
+print(f"Money Received = {received:,.2f}")
+print(f"{int(received)//1000} Thousands")

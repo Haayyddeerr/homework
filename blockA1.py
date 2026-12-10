@@ -1,0 +1,7 @@
+n=int(input("Number :  "))
+ch1=input("Word 1 :  ")
+ch2=input("Word 2 :  ")
+print("positive" if n>0 else "negative" if n<0 else "zero")
+print("coat" if n<0 else "jacket" if 0<=n<=15 else "t-shirt" if 16<=n<=25 else "stay in the shade")
+print("Sunday" if n==1 else "Monday" if n==2 else"Tuesday" if n==3 else "Wednesday" if n==4 else "Thursday" if n==5 else "Friday" if n==6 else "Saturday"if n==7 else "Invalid")
+print(f"{ch1}" if len(ch1)>len(ch2) else f"{ch2}" if len(ch1)>len(ch2) else "same length")
