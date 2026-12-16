@@ -1,0 +1,8 @@
+n = int(input())
+numbers = tuple(int(value) for value in input().split())
+target = int(input())
+print(f"Ends: {numbers[0]} {numbers[-1]}")
+print(f"Middle: {numbers[1:-1]}")
+print(f"Count: {numbers.count(target)}")
+print(f"First index: {numbers.index(target) if target in numbers else -1}")
+print(f"Original: {numbers}")

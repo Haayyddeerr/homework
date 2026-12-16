@@ -1,0 +1,7 @@
+club_a = set(input().split())
+club_b = set(input().split())
+print(f"Either: {sorted(club_a | club_b)}")
+print(f"Both: {sorted(club_a & club_b)}")
+print(f"A only: {sorted(club_a - club_b)}")
+print(f"B only: {sorted(club_b - club_a)}")
+print(f"Exactly one: {sorted(club_a ^ club_b)}")

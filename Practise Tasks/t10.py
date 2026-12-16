@@ -1,0 +1,5 @@
+a=input().strip()
+b=input()
+c=input()
+print(a.find(b))
+print(a.replace(b,c))

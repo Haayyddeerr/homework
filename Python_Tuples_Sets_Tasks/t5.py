@@ -1,0 +1,6 @@
+names = input().split()
+unique_names = set(names)
+print(f"Visits: {len(names)}")
+print(f"People: {len(unique_names)}")
+print(f"Extra visits: {len(names) - len(unique_names)}")
+print(f"Names: {sorted(unique_names)}")

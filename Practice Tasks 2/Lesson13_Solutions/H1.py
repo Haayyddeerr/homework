@@ -1,0 +1,6 @@
+values = (8, 3, 8, 1, 5)
+print('Endpoints:', values[0], values[-1])
+print('Middle slice:', values[1:4])
+print('Count of 8:', values.count(8))
+print('First index of 1:', values.index(1))
+print('Unchanged tuple:', values)
